@@ -1,0 +1,247 @@
+body,
+html {
+  margin: 0;
+  padding: 0;
+}
+
+/* Tab buttons */
+.dc_custom-tabs {
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+  padding: 10px;
+}
+
+.dc_custom-tabs p {
+  margin: 0;
+}
+
+.dc_tab {
+  overflow: hidden;
+  display: flex;
+  flex-direction: row;
+  column-gap: 6px;
+  align-items: stretch;
+}
+
+.dc_tab button {
+  background-color: #fff;
+  border: 1px solid #ccd2d6ff;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 10px 4px;
+  transition: 0.3s;
+}
+
+.dc_tab button.dc_tablinks:nth-child(1) {
+  flex: 1;
+  text-align: center;
+}
+
+.dc_tab button.dc_tablinks:nth-child(2) {
+  flex: 0.5;
+  text-align: center;
+}
+.dc_tab button.dc_tablinks:nth-child(3) {
+  flex: 2;
+}
+
+.dc_tab button:hover,
+.dc_tab button.active {
+  background-color: #f4f6f7;
+  border: 1px solid #2d3033ff;
+}
+
+.dc_tablinks {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  column-gap: 6px;
+  min-width: 74px;
+}
+
+.dc_tablinks:nth-child(3) {
+  max-width: 100%;
+}
+
+.dc_payment-option-refs {
+  display: flex;
+  flex-direction: row;
+}
+
+.dc_dotted-border {
+  border-left: 1px dashed #ccc;
+  border-right: 1px dashed #ccc;
+}
+
+.dc_payment-option-ref_img-container {
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+.dc_payment-option-ref_img-container img {
+  width: 40px;
+}
+
+/* Style the tab content 1 */
+.dc_tabcontent {
+  border-radius: 4px;
+  display: none;
+  padding: 12px;
+  border: none;
+  background-color: #f4f6f7;
+}
+
+.dc_tabcontent__container-1 {
+  display: flex;
+  flex-direction: column;
+}
+
+.dc_tabcontent__info:first-child {
+  padding-bottom: 10px;
+  border-bottom: 1px dashed #ccc;
+}
+
+.dc_tabcontent__info-1__price-box {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.dc_tabcontent__info-1__price {
+  display: flex;
+  flex-direction: row;
+  column-gap: 6px;
+  align-items: center;
+}
+
+.dc_tabcontent__info-1__price-box p,
+.dc_tabcontent__info-1__price--current {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.dc_tabcontent__info-1__price--original {
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: line-through;
+  color: #919394;
+}
+
+.dc_tabcontent__info-1 p {
+  font-size: 14px;
+}
+
+.dc_tabcontent__info__features-list {
+  display: flex;
+  flex-direction: column;
+  row-gap: 6px;
+  list-style: none;
+  padding: 10px 0px 0px 0px;
+  margin: 0;
+}
+
+.dc_tabcontent__info__item {
+  font-size: 14px;
+  display: flex;
+  flex-direction: row;
+  column-gap: 6px;
+}
+
+/* Style the tab content 2 */
+.dc_tabcontent__info-2 {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.dc_tabcontent__info-2__month-info {
+  display: flex;
+  flex-direction: row;
+  column-gap: 4px;
+  align-items: center;
+}
+
+.dc_tabcontent__info-2__left {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.dc_tabcontent__info-2__discount {
+  background-color: #24272a;
+  border-radius: 20px;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 4px 9px;
+}
+
+.dc_tabcontent__info-2__price {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.dc_tabcontent__info-2__right {
+  display: flex;
+  flex-direction: column;
+  row-gap: 4px;
+}
+.dc_tabcontent__info-2__right-moreinfo {
+  color: #24272a;
+  font-size: 14px;
+  font-weight: 400;
+  text-align: right;
+}
+
+.dc_tabcontent__container-2 .dc_tabcontent__info:last-child {
+  border-top: 1px dashed #ccc;
+  padding-top: 12px;
+  margin-top: 12px;
+}
+
+.dc_tabcontent__info-2__left-text,
+.dc_tabcontent__info-2__right {
+  font-size: 14px;
+  text-transform: capitalize;
+  font-weight: 700;
+}
+
+.dc_tabcontent__info-2__right-rentweekly {
+  color: #24272a;
+}
+
+/* Style the tab content 3 */
+.dc_tabcontent__info-3 {
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+.dc_tabcontent__info-3__title {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.dc_tabcontent__info-3__steps {
+  background-color: #fff;
+  border-radius: 4px;
+  padding: 10px;
+}
+.dc_tabcontent__info__item strong {
+  white-space: nowrap;
+}
+
+.dc_tabcontent__info-3 .dc_tabcontent__info__features-list {
+  padding-top: 0px;
+}
+
+.dc_tabcontent__container-3 .dc_tabcontent__info-3:last-child {
+  padding-top: 10px;
+}

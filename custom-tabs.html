@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Tabs</title>
+    <link rel="stylesheet" href="custom-tabs.css">
+</head>
+
+<body>
+    <div class="dc_custom-tabs">
+        <!-- Tab links -->
+        <div class="dc_tab">
+            <button class="dc_tablinks" onclick="openDcTab(event, 'dc_tab-option-1')" >Buy Now</button>
+            <button class="dc_tablinks" onclick="openDcTab(event, 'dc_tab-option-2')" >Try</button>
+            <button class="dc_tablinks" onclick="openDcTab(event, 'dc_tab-option-3')" id="defaultOpen"><span>Pay Later</span>
+                <div class="dc_payment-option-refs">
+                    <div class="dc_payment-option-ref_img-container dc_dotted-border">
+                        <img src="https://assets.replocdn.com/projects/c9b7b20e-6709-4327-b3bc-a1fba9974c0d/6a13ac4d-5bee-4854-a600-f31da2f006e6" alt="">
+                    </div>
+                    <div class="dc_payment-option-ref_img-container">
+                        <img src="https://assets.replocdn.com/projects/c9b7b20e-6709-4327-b3bc-a1fba9974c0d/4a5db33c-120a-4808-aeed-05352dac2c2a" alt="">
+                    </div>
+                </div>
+            </button>
+        </div>
+
+        <!-- Tab content -->
+        <div id="dc_tab-option-1" class="dc_tabcontent">
+            <div class="dc_tabcontent__container-1">
+                <div class="dc_tabcontent__info dc_tabcontent__info-1">
+                    <div class="dc_tabcontent__info-1__price-box">
+                        <p>Buy Now</p>
+                        <div class="dc_tabcontent__info-1__price">
+                            <span class="dc_tabcontent__info-1__price--current">$648.00</span>
+                            <span class="dc_tabcontent__info-1__price--original">$810.00</span>
+                        </div>
+                    </div>
+                    <p>Get the most durable crate on the market</p>
+                </div>
+                <div class="dc_tabcontent__info-1">
+                    <ul class = "dc_tabcontent__info__features-list">
+                        <li class="dc_tabcontent__info__item">
+                            <img src="https://assets.replocdn.com/projects/c9b7b20e-6709-4327-b3bc-a1fba9974c0d/b33f12d3-0716-40d4-b2a2-b0cabe4ba9e7?width=820" width="16" height="16">
+                            <p>30-Day Risk-Free Trial</p>
+                        </li>
+                        <li class="dc_tabcontent__info__item">
+                            <img src="https://assets.replocdn.com/projects/c9b7b20e-6709-4327-b3bc-a1fba9974c0d/4a8a721d-ef59-492f-8af3-2cdba01fd585?width=820" width="16" height="16">
+                            <p>Fast Shipping</p>
+                        </li>
+                        <li class="dc_tabcontent__info__item">
+                            <img src="https://assets.replocdn.com/projects/c9b7b20e-6709-4327-b3bc-a1fba9974c0d/7bf16171-164b-4dee-af8a-ff58054e8810?width=1800" width="16" height="16">
+                            <p>Free Returns & Exchanges</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+        </div>
+
+        <div id="dc_tab-option-2" class="dc_tabcontent">
+            <div class="dc_tabcontent__container-2">
+                <div class="dc_tabcontent__info dc_tabcontent__info-2">
+                    <div class="dc_tabcontent__info-2__left">
+                        Try At Home
+                    </div>
+                    <div class="dc_tabcontent__info-2__right">
+                        <div class="dc_tabcontent__info-2__month-info">
+                            <span class = "dc_tabcontent__info-2__discount">50% Off 1st Mo</span>
+                            <span class = "dc_tabcontent__info-2__price">$24/month</span>
+                        </div>
+                        <a href="#" class = "dc_tabcontent__info-2__right-moreinfo">More Info</a>
+                    </div>
+                </div>
+                <div class="dc_tabcontent__info dc_tabcontent__info-2">
+                     <ul class = "dc_tabcontent__info__features-list">
+                        <li class="dc_tabcontent__info__item">
+                            <img src="https://assets.replocdn.com/projects/c9b7b20e-6709-4327-b3bc-a1fba9974c0d/b33f12d3-0716-40d4-b2a2-b0cabe4ba9e7?width=1800" width="16" height="16">
+                            <p>No commitment; cancel & return anytime*</p>
+                        </li>
+                        <li class="dc_tabcontent__info__item">
+                            <img src="https://assets.replocdn.com/projects/c9b7b20e-6709-4327-b3bc-a1fba9974c0d/b33f12d3-0716-40d4-b2a2-b0cabe4ba9e7?width=1800" width="16" height="16">
+                            <p>Request a purchase quote anytime</p>
+                        </li>
+                        <li class="dc_tabcontent__info__item">
+                            <img src="https://assets.replocdn.com/projects/c9b7b20e-6709-4327-b3bc-a1fba9974c0d/b33f12d3-0716-40d4-b2a2-b0cabe4ba9e7?width=1800" width="16" height="16">
+                            <p>*3 month minimum duration</p>
+                        </li>
+                        <li class="dc_tabcontent__info__item">
+                            <img src="https://assets.replocdn.com/projects/c9b7b20e-6709-4327-b3bc-a1fba9974c0d/35c5b8b7-f3ca-44a7-b3fc-a98c5c2352c1?width=1800" width="16" height="16">
+                            <p>No-cost replacements†</p>
+                        </li>
+                        <li class="dc_tabcontent__info__item">
+                            <img src="https://assets.replocdn.com/projects/c9b7b20e-6709-4327-b3bc-a1fba9974c0d/4a8a721d-ef59-492f-8af3-2cdba01fd585?width=1800" width="16" height="16">
+                            <p>Free shipping both ways</p>
+                        </li>
+                    </ul>
+                </div>
+                <div class="dc_tabcontent__info dc_tabcontent__info-2">
+                    <div class="dc_tabcontent__info-2__left">
+                        <p class = "dc_tabcontent__info-2__left-text">Traveling? Short Term Needed?</p>
+                    </div>
+                    <div class="dc_tabcontent__info-2__right">
+                        <a href="#" class = "dc_tabcontent__info-2__right-rentweekly">Rent Weekly</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="dc_tab-option-3" class="dc_tabcontent">
+            <div class="dc_tabcontent__container-3">
+                <div class="dc_tabcontent__info dc_tabcontent__info-3">
+                    <p class ="dc_tabcontent__info-3__title">Financing available at checkout</p>
+                    <div class = "dc_tabcontent__info-3__steps">
+                        <ul class = "dc_tabcontent__info__features-list">
+                            <li class="dc_tabcontent__info__item"><strong>Step 1:</strong> Add the product to cart</li>
+                            <li class="dc_tabcontent__info__item"><strong>Step 2:</strong> Select one of our financing options on the checkout page</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="dc_tabcontent__info dc_tabcontent__info-3">
+                    Check your purchasing power
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="custom-tabs.js"></script>
+    <script>
+        // Get the element with id="defaultOpen" and click on it
+        document.getElementById("defaultOpen").click();
+    </script>
+</body>
+
+</html>
